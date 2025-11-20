@@ -1,14 +1,16 @@
-import FlawlessSection from '@/components/FlawlessSection'
-import HeroDashboard from '@/components/HeroDashboard'
+import AboutSection from '@/components/AboutSection'
+import CommunitiesSection from '@/components/CommunitiesSection'
 import HeroSection from '@/components/HeroSection'
+import ScrollTextSection from '@/components/ScrollTextSection'
 import React from 'react'
 
 function Home() {
   return (
     <div>
         <HeroSection/>
-        <HeroDashboard/>
-        {/* <FlawlessSection/> */}
+        <CommunitiesSection/>
+        <AboutSection/>
+        <ScrollTextSection/>
     </div>
   )
 }
